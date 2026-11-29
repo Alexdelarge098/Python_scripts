@@ -40,3 +40,5 @@ jobs:
         run: python largest_file.py .
       - name: run the today's modified file
         run: python todays_modified_file.py .
+      - name: count pdf files
+        run: python count_pdf_files.py .
