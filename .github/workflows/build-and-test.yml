@@ -44,3 +44,5 @@ jobs:
         run: python count_pdf_files.py .
       - name: run smallest files
         run: python find_smallest_files.py .
+      - name: run file extension count
+        run: python count_files_extension.py .
