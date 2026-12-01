@@ -9,11 +9,11 @@ tx_count=0
 
 for file in folder.rglob("*"):
     if file.is_file():
-        if file.suffix == "pdf":
+        if file.suffix == ".pdf":
             pdf_count += 1
-        elif file.suffix == "py":
+        elif file.suffix == ".py":
             py_count += 1
-        elif file.suffix == "txt":
+        elif file.suffix == ".txt":
             tx_count += 1
 
 print("File report")
