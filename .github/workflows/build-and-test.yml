@@ -46,3 +46,5 @@ jobs:
         run: python find_smallest_files.py .
       - name: run file extension count
         run: python count_files_extension.py .
+      - name: run the oldest file
+        run: python find_oldest_file.py .
