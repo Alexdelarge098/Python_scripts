@@ -48,3 +48,5 @@ jobs:
         run: python count_files_extension.py .
       - name: run the oldest file
         run: python find_oldest_file.py .
+      - name: run longest file
+        run: python longest_file_name.py .
