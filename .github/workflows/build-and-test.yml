@@ -50,3 +50,5 @@ jobs:
         run: python find_oldest_file.py .
       - name: run longest file
         run: python longest_file_name.py .
+      - name: run hidden files
+        run: python count_hidden_files.py .
