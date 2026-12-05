@@ -52,3 +52,5 @@ jobs:
         run: python longest_file_name.py .
       - name: run hidden files
         run: python count_hidden_files.py .
+      - name: run count details progra
+        run: python count_details.py sample.txt
