@@ -55,4 +55,4 @@ jobs:
       - name: run count details program
         run: python count_details.py sample.txt
       - name: run common file extensions
-        run: python common_file_extensions.py .
+        run: python common_file_extension.py .
