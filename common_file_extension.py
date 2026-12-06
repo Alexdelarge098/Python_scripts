@@ -19,7 +19,7 @@ def most_common_extension(folder):
 
     max_count=max(extension.values())
 
-    for ext, count in extension.item():
+    for ext, count in extension.items():
         if count == max_count:
             print(f"Most common extension: {ext}")
             print(f"Count: {count}")
