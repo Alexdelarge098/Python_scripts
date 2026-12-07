@@ -57,4 +57,4 @@ jobs:
       - name: run common file extensions
         run: python common_file_extension.py .
       - name: run largest log files
-        run: run large_log_files.py .
+        run: python large_log_files.py .
