@@ -56,3 +56,5 @@ jobs:
         run: python count_details.py sample.txt
       - name: run common file extensions
         run: python common_file_extension.py .
+      - name: run largest log files
+        run: run large_log_files.py .
