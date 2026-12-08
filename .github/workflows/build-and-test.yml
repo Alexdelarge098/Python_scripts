@@ -58,3 +58,5 @@ jobs:
         run: python common_file_extension.py .
       - name: run largest log files
         run: python large_log_files.py .
+      - name: run the recently modifed files
+        run: python recently_modified_files.py .
