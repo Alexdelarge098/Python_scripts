@@ -60,3 +60,5 @@ jobs:
         run: python large_log_files.py .
       - name: run the recently modifed files
         run: python recently_modified_files.py .
+      - name: run python process
+        run: python find_python_process.py
